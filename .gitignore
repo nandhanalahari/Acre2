@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+!.env.local.example
+.venv/
+.cursor/
+*.db
+__pycache__/
+.DS_Store

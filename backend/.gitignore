@@ -1,0 +1,5 @@
+.env
+acre.db
+uploads/
+__pycache__/
+*.pyc

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "tx-bindweed",
+    "class_name": "bindweed",
+    "pesticide_name": "Glyphosate (spot-treat)",
+    "organic_alternative": "Repeated cultivation + mulch",
+    "application_notes": "Apply when weeds are actively growing; avoid drift to crops.",
+    "cost_per_application": 35.0,
+    "source": "UC IPM"
+  },
+  {
+    "id": "tx-early-blight",
+    "class_name": "early_blight",
+    "pesticide_name": "Copper fungicide",
+    "organic_alternative": "Copper soap",
+    "application_notes": "Begin at first sign; repeat every 7-10 days in wet weather.",
+    "cost_per_application": 28.0,
+    "source": "UC IPM"
+  },
+  {
+    "id": "tx-late-blight",
+    "class_name": "late_blight",
+    "pesticide_name": "Chlorothalonil",
+    "organic_alternative": "Copper + removal of infected tissue",
+    "application_notes": "Critical for tomato; monitor after rain events.",
+    "cost_per_application": 42.0,
+    "source": "UC IPM"
+  },
+  {
+    "id": "tx-aphids",
+    "class_name": "aphids",
+    "pesticide_name": "Insecticidal soap",
+    "organic_alternative": "Neem oil spray",
+    "application_notes": "Spray undersides of leaves; best in cool morning hours.",
+    "cost_per_application": 18.0,
+    "source": "UC IPM"
+  },
+  {
+    "id": "tx-spider-mites",
+    "class_name": "spider_mites",
+    "pesticide_name": "Abamectin",
+    "organic_alternative": "Horticultural oil",
+    "application_notes": "Mites thrive in dry heat; increase humidity where possible.",
+    "cost_per_application": 32.0,
+    "source": "UC IPM"
+  },
+  {
+    "id": "tx-lambsquarters",
+    "class_name": "lambsquarters",
+    "pesticide_name": "Pelargonic acid (organic burn-down)",
+    "organic_alternative": "Hand-pull + mulch",
+    "application_notes": "Common seedling weed in Gill Tract tomato rows.",
+    "cost_per_application": 22.0,
+    "source": "UC IPM"
+  }
+]
